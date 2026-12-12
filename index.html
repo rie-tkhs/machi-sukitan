@@ -700,7 +700,7 @@ function layout(){
   Object.assign(sign.style,{width:lw+'px',left:lx+'px',top:ly+'px'});
   const lh=lw*LR,sx=lx+lw*TAIL[0],sy=ly+lh*TAIL[1];
   const intro=document.getElementById('intro');
-  if(wide){const iw=Math.min(Math.max(lw*1.05,220),ix-26);Object.assign(intro.style,{width:iw+'px',left:(lx+Math.max(0,(lw-iw)/2-10))+'px',top:(ly+lh+18)+'px'});}
+  if(wide){const iw=Math.min(Math.max(lw*1.05,220),ix-26);intro.querySelector('.catch').style.fontSize=Math.max(15,Math.min(27,iw/10.8))+'px';Object.assign(intro.style,{width:iw+'px',left:(lx+Math.max(0,(lw-iw)/2-10))+'px',top:(ly+lh+18)+'px'});}
   else{Object.assign(intro.style,{width:(W-24)+'px',left:'12px',top:(ly+lh+10)+'px'});}
   const introB=(wide?ly+lh+18:ly+lh+10)+intro.offsetHeight;
   if(!wide){town.style.top=(introB+20)+'px';fv.style.height=(introB+20+th+70)+'px';}else{fv.style.height='';town.style.top=Math.max(H*0.03,(fv.offsetHeight-th)/2)+'px';}
@@ -714,7 +714,7 @@ function layout(){
          [ix+tw*0.3,below+6],[ix+tw*0.7,below-4],[ir+rm*0.45,below-30],[ir+rm*0.7,FH*0.5],[ir+rm*0.35,FH*0.2],[ir+rm*0.15,FH*0.1],
          [ir+rm*0.6,FH*0.06],[W-14,FH*0.25],[W-24,FH*0.7],[W-40,FH+20]];
   }else{
-    pts=[[sx,sy],[sx+lw*0.06,sy+lh*0.25],[Math.min(W-16,sx+W*0.25),ly+lh*0.9],[W-10,introB],[W-12,ttop+th*0.3],[W-10,tb+10],[W*0.5,tb+40],[W-20,FH+20]];
+    pts=[[sx,sy],[sx+lw*0.06,sy+lh*0.22],[Math.min(W-14,sx+W*0.22),ly+lh*0.78],[W-7,ly+lh+30],[W-6,introB],[W-12,ttop+th*0.3],[W-10,tb+6],[W*0.45,tb+16],[W*0.12,FH-10],[W*0.3,FH+30]];
   }
   const fvN=pts.length;Lfv=lenOf(pts);
   // 扉の中へ縫い進む
