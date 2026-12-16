@@ -102,7 +102,7 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
 .step p{margin:0;font-size:15px;line-height:1.7}
 .soon{color:#7a6f63;font-size:13px}
 .parts{grid-column:1/-1;width:100%;display:block;margin-top:4px;background:#fff;border-radius:28px;padding:10px}
-.fudaimg{grid-column:1/-1;width:min(100%,380px);margin:4px auto 0;display:block}
+.fudaimg{grid-column:1/-1;width:min(100%,560px);margin:4px auto 0;display:block}
 .apply,.done{grid-column:1/-1;background:#fff;border-radius:40px 34px 44px 30px;padding:28px 30px 30px;max-width:640px;width:100%;margin:0 auto 12px;box-shadow:0 0 0 2px var(--red)}
 .ftitle,.dtitle{font-size:20px;font-weight:700;color:var(--red);margin:0 0 14px}
 .f{display:block;border:0;margin:0 0 16px;padding:0}
@@ -133,10 +133,11 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
  background:radial-gradient(circle at 14.8% 76%,rgba(255,214,140,.95) 0,rgba(255,190,90,.35) 5%,transparent 11%),radial-gradient(circle at 23.8% 76%,rgba(255,214,140,.95) 0,rgba(255,190,90,.35) 5%,transparent 11%),radial-gradient(circle at 44.2% 76%,rgba(255,214,140,.95) 0,rgba(255,190,90,.35) 5%,transparent 11%),radial-gradient(circle at 93.5% 42%,rgba(255,214,140,.9) 0,rgba(255,190,90,.3) 5%,transparent 11%),radial-gradient(ellipse at 55% 38%,rgba(255,170,90,.35) 0,transparent 26%);animation:flicker 5s ease-in-out infinite}
 .reveal.shown .blob.night .dusk{opacity:.55}.reveal.shown .blob.night .lamps{opacity:1}
 @keyframes flicker{0%,100%{filter:brightness(1)}48%{filter:brightness(1.12)}52%{filter:brightness(.92)}}
-.fudaart{width:min(150px,40vw);display:block;margin:0 auto;transform-origin:50% 6%;animation:swing 3.6s ease-in-out infinite}
+.orcomp{margin:0 auto 18px;width:min(100%,320px)}.orcomp img{display:block;width:100%;height:auto}.orcomp figcaption{font-size:11px;color:#7A6F63;margin-top:6px;line-height:1.5}
+.fudaart{width:min(200px,50vw);height:auto;display:block;margin:0 auto;transform-origin:50% 6%;animation:swing 3.6s ease-in-out infinite}
 .apply.plain p{margin:0 0 12px}
 .side{display:flex;gap:16px;align-items:center;border-top:1px solid #eadfca;padding-top:16px;margin-top:6px}
-.fudamini{width:62px;flex:none}
+.fudamini{width:84px;height:auto;flex:none}
 .side b{display:block}.side p{margin:2px 0 10px!important}
 .sub{font:inherit;font-weight:700;font-size:15px;padding:9px 22px;border-radius:999px;border:2px solid var(--red);background:#fff;color:var(--red);cursor:pointer;transition:transform .25s cubic-bezier(.2,.9,.3,1.4)}
 .sub:hover{transform:translateY(-2px) rotate(-1deg)}
@@ -359,7 +360,7 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
     <div class="step" style="--i:0"><i>1</i><b>キットは二組で一セット</b><p>一組は、自分のお店のごみ箱に。</p></div>
     <div class="step" style="--i:1"><i>2</i><b>大晦日から三が日のうち、開けられるときに</b><p>一時間でも、四日間でもかまいません。</p></div>
     <div class="step" style="--i:2"><i>3</i><b>もう一組は、おすそわけ</b><p>おすそわけの包みでくるんで、近所のお店へ。渡さなくてもかまいません。</p></div>
-    <img class="fudaimg" src="img/oaz_wrap.png" alt="おすそわけの包みのおもてとうら。おもてに「おすそわけ　〇〇商店より」、うらに「よかったら、三が日だけ。」">
+    <img class="fudaimg" src="img/oaz_wrap_beige.jpg" alt="おすそわけの包み紙のおもてとうら。おもてに「おすそわけ」、うらに「よかったら、三が日だけ。いつものごみ箱で、まちの「おあずかり」を。できる時間に、できる分だけ。」">
   </div>
   <nav class="next" aria-label="ほかの出番">
     <p class="nt">ほかの扉も、のぞいてみる</p>
@@ -393,7 +394,7 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
       <figure class="photo" style="--i:1"><img src="img/orus_mado.jpg" alt="れんがの壁の窓から、店の中のあかりがこぼれている"><figcaption>窓からこぼれるあかり</figcaption></figure>
       <figure class="photo" style="--i:2"><img src="img/orus_misesaki.jpg" alt="店の入口を照らす小さなライトと、足元の行灯"><figcaption>店先の小さなあかり</figcaption></figure>
     </div>
-    <p class="credit2">写真：筆者撮影（店名などは加工して消しています）</p>
+    <p class="credit2">写真：筆者撮影（店舗名等は加工により削除。活動への参加を示すものではない。）</p>
   </div>
 
   <div class="beat" data-anchor="r">
@@ -402,7 +403,7 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
       <p class="big">閉店してから、<br>もう一時間だけ。</p>
       <p class="lead2">あなたが帰ったあとも、あかりがまちのおるすばん。</p>
     </div>
-    <div class="reveal"><svg class="fudaart" viewBox="0 0 120 170" role="img" aria-label="「おるすばん中」の札"><g id="fudaart-shape"><path d="M60 4c-9 0-14 7-11 14l11 12 11-12c3-7-2-14-11-14z" fill="none" stroke="#D02E2D" stroke-width="2.4"/><rect x="14" y="30" width="92" height="132" rx="10" fill="#FBEDEA" stroke="#D02E2D" stroke-width="2.4"/><circle cx="60" cy="42" r="3.5" fill="#fff" stroke="#D02E2D" stroke-width="1.6"/><path d="M44 88l16-14 16 14v20H44z" fill="none" stroke="#D02E2D" stroke-width="2.4" stroke-linejoin="round"/><rect x="55" y="95" width="10" height="13" fill="#D02E2D"/><text x="60" y="130" text-anchor="middle" font-size="12" fill="#D02E2D" font-family="Zen Maru Gothic, sans-serif" font-weight="700">おるすばん</text><text x="60" y="147" text-anchor="middle" font-size="12" fill="#D02E2D" font-family="Zen Maru Gothic, sans-serif" font-weight="700">中</text></g></svg></div>
+    <div class="reveal"><figure class="orcomp"><img src="img/orus_comp.jpg" alt="閉店後の店先。入口横の準備中の札に重ねて、「おるすばん中」のドアプレートが下がっている（合成イメージ）"><figcaption>設置イメージ（筆者撮影の写真を加工）<br>店舗名等は加工により削除。活動への参加を示すものではない。</figcaption></figure><img class="fudaart" src="img/orus_plates.png" alt="おるすばんのドアプレート。おもてに「おるすばん中」、うらに「まちの好き担　おるすばん」"></div>
   </div>
 
   <div class="omoteura reveal" data-anchor="pair">
@@ -425,7 +426,7 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
     <div class="step qa" style="--i:1"><b>どれくらいの時間？</b><p>閉店してから、もう一時間だけ。</p></div>
     <div class="step qa" style="--i:2"><b>毎日やらないといけない？</b><p>いいえ。できる日だけで大丈夫です。</p></div>
     <div class="step qa" style="--i:3"><b>申し込みはいる？</b><p>いりません。商店会に入っていなくても、あかりを残すだけで参加できます。</p></div>
-    <div class="step qa" style="--i:4"><b>札はいるの？</b><p>なくても参加できます。目印を添えたい方には、「おるすばん」の札をご用意しています。</p></div>
+    <div class="step qa" style="--i:4"><b>ドアプレートはいるの？</b><p>なくても参加できます。目印を添えたい方には、「おるすばん」のドアプレートをご用意しています。</p></div>
     <div class="step qa" style="--i:5"><b>やったことは伝えられる？</b><p>よければ、「今日、おるすばんしました」と知らせることができます。</p></div>
   </div>
   <div class="more" id="orus-do" hidden>
@@ -433,13 +434,13 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
       <p class="ftitle">あかりを残すだけで、参加できます。</p>
       <p>申し込みはいりません。できる日に、閉店してからもう一時間だけ、お店のあかりを残してください。</p>
       <div class="side">
-        <svg class="fudamini" viewBox="0 0 120 170" aria-hidden="true"><use href="#fudaart-shape"/></svg>
-        <div><b>あかりに、目印を添えたい方へ</b><p>「おるすばん」の札をご用意しています。</p>
-        <button class="sub" type="button" data-show="orus-form">おるすばんの札を受け取る</button></div>
+        <img class="fudamini" src="img/orus_plates.png" alt="">
+        <div><b>あかりに、目印を添えたい方へ</b><p>「おるすばん」のドアプレートをご用意しています。</p>
+        <button class="sub" type="button" data-show="orus-form">おるすばんのドアプレートを受け取る</button></div>
       </div>
     </div>
     <form class="apply" id="orus-form" data-done="orus-done" hidden novalidate>
-      <p class="ftitle">札の受け取りを申し込む</p>
+      <p class="ftitle">ドアプレートの受け取りを申し込む</p>
       <label class="f"><span>お店の名前</span><input name="shop" type="text" autocomplete="organization" placeholder="例：〇〇商店" required></label>
       <fieldset class="f"><legend>受け取る場所</legend>
         <label class="chip"><input type="radio" name="place" value="〇〇商店会（〇〇商店）" required><span>〇〇商店会（〇〇商店）</span></label>
@@ -480,14 +481,14 @@ body{margin:0;word-break:auto-phrase;text-wrap:pretty;background:var(--paper);co
       <div class="sheet" id="kawa-sheet" aria-label="かわらばん12月号の見本">
         <div class="sh-head"><b>まちのかわらばん</b><span>12月号</span></div>
         <div class="sh-grid">
-          <figure><img src="img/orus_wide.jpg" alt=""><figcaption><b>帰り道のあかり。</b>撮影：さくら</figcaption></figure>
-          <figure><img src="img/orus_kanban.jpg" alt=""><figcaption><b>路地の夜。</b>撮影：坂の上</figcaption></figure>
-          <figure><img src="img/orus_mado.jpg" alt=""><figcaption><b>窓からこぼれるあかり。</b>撮影：ゆしまのねこ</figcaption></figure>
-          <figure><img src="img/orus_misesaki.jpg" alt=""><figcaption><b>いつものお店に。</b>撮影：K.T</figcaption></figure>
+          <figure><img src="img/kawa_line1.jpg" alt=""><figcaption><b>坂の上の神社。</b>撮影：さくら</figcaption></figure>
+          <figure><img src="img/kawa_line2.jpg" alt=""><figcaption><b>石段をのぼる。</b>撮影：坂の上</figcaption></figure>
+          <figure><img src="img/kawa_line3.jpg" alt=""><figcaption><b>角のカフェ。</b>撮影：ゆしまのねこ</figcaption></figure>
+          <figure><img src="img/kawa_line4.jpg" alt=""><figcaption><b>ベランダの緑。</b>撮影：K.T</figcaption></figure>
         </div>
         <p class="sh-foot">あなたの一枚が、まちの今を伝える。</p>
       </div>
-      <p class="ai">見本（写真：筆者撮影、名前は例）<button class="pr" type="button" id="kawa-print">印刷してみる</button></p>
+      <p class="ai">見本（絵：まちの線画、名前は例）<button class="pr" type="button" id="kawa-print">印刷してみる</button></p>
     </div>
   </div>
 
